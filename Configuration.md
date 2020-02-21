@@ -36,7 +36,7 @@ sub = Technical account email
 
 secret = private.key
 
-Here is an idea of what the values might look like:
+### Example
 
 {
 
