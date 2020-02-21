@@ -1,0 +1,1 @@
+Use the SDK. That's how to do it.
