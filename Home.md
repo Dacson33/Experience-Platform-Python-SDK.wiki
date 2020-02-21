@@ -8,4 +8,6 @@ Welcome to the Adobe Experience Platform Python SDK wiki. (Bit of a mouthful, is
 
 
 ### Disclaimer:
-This project is a capstone project for Adobe, and in no way, shape, or form represents the interests of Adobe or is affiliated with them in any other legal way. The Adobe help desk will also probably not be helpful if you run into any issues. 
+This project is a capstone project for Adobe, and in no way, shape, or form represents the interests of Adobe or is affiliated with them in any other legal way. 
+
+The Adobe help desk will also probably not be helpful if you run into any issues. 
