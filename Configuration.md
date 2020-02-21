@@ -6,19 +6,19 @@ The file requirements.txt has all the dependency information inside it. For easy
 Once the config file is created, put it into the project directory in the same folder as API.py.
 
 ### Config.Json
-For creating the config.json file, use the following format: (The example given is not valid)
+For creating the config.json file, use the following format, with all blank strings replaced with correct values:
 
 {
 
-  "api_key":"L0remIpsum",
+  "api_key":"",
 
-  "client_secret":"L0rem-Ipsum-More",
+  "client_secret":"",
 
-  "ims_org":"L0REMIPSUM@AdobeOrg",
+  "ims_org":"",
 
-  "sub":"L0REMIPSUM@/techacct.adobe.com",
+  "sub":"",
 
-  "secret":"-----BEGIN PRIVATE KEY----L0rem\Ipsum-----END PRIVATE KEY-----"
+  "secret":""
 
 }
 
@@ -35,3 +35,19 @@ ims_org = Organization ID
 sub = Technical account email
 
 secret = private.key
+
+If you are worried about whether the values you get are right, here is an idea of what they might look like:
+
+{
+
+  "api_key":"L0remIpsum",
+
+  "client_secret":"L0rem-Ipsum-More",
+
+  "ims_org":"L0REMIPSUM@AdobeOrg",
+
+  "sub":"L0REMIPSUM@/techacct.adobe.com",
+
+  "secret":"-----BEGIN PRIVATE KEY----L0rem\Ipsum-----END PRIVATE KEY-----"
+
+}
