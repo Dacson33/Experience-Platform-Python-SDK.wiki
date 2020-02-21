@@ -1,11 +1,17 @@
 ### Config.Json
 For creating the config.json file, use the following format: (The example given is not valid)
 {
+
   "api_key":"L0remIpsum",
+
   "client_secret":"L0rem-Ipsum-More",
+
   "ims_org":"L0REMIPSUM@AdobeOrg",
+
   "sub":"L0REMIPSUM@techacct.adobe.com",
+
   "secret":"-----BEGIN PRIVATE KEY----L0rem\Ipsum-----END PRIVATE KEY-----"
+
 }
 
 You can gather the necessary information for the config file by following the tutorial at: https://www.adobe.io/apis/experienceplatform/home/tutorials/alltutorials.html#!api-specification/markdown/narrative/tutorials/authenticate_to_acp_tutorial/authenticate_to_acp_tutorial.md
