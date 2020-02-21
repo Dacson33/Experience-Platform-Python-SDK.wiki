@@ -1,10 +1,10 @@
 Welcome to the Adobe Experience Platform Python SDK wiki. (Bit of a mouthful, isn't it)
 
-About has general information about the SDK
+**About** has general information about the SDK
 
-How-to has information about setting up and using the SDK in your projects.
+**How-to** has information about setting up and using the SDK in your projects.
 
-Configuration has information for what a config.json file should look like, and what dependencies you will need for the SDK to run.
+**Configuration** has information for what a config.json file should look like, and what dependencies you will need for the SDK to run.
 
 
 ### Disclaimer:
