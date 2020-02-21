@@ -29,6 +29,8 @@ sub = Technical account email
 
 secret = private.key
 
+Once the config file is created, put it into the project directory in the same folder as API.py.
+
 ### Project Configuration
 Our project was built in Python 3.7, and may not work as anticipated on a lower version number.
 
