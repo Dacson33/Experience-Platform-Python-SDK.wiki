@@ -1,5 +1,6 @@
 ### Config.Json
 For creating the config.json file, use the following format: (The example given is not valid)
+
 {
 
   "api_key":"L0remIpsum",
