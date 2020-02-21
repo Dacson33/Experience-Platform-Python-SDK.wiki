@@ -18,10 +18,15 @@ For creating the config.json file, use the following format: (The example given 
 You can gather the necessary information for the config file by following the tutorial at: https://www.adobe.io/apis/experienceplatform/home/tutorials/alltutorials.html#!api-specification/markdown/narrative/tutorials/authenticate_to_acp_tutorial/authenticate_to_acp_tutorial.md
 
 The tutorial uses a few different names for things, so here's what each value should hold:
+
 api_key = API Key (Client ID)
+
 client_secret = Client secret
+
 ims_org = Organization ID
+
 sub = Technical account email
+
 secret = private.key
 
 ### Project Configuration
