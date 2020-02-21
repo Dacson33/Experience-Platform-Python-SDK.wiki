@@ -9,7 +9,7 @@ For creating the config.json file, use the following format: (The example given 
 
   "ims_org":"L0REMIPSUM@AdobeOrg",
 
-  "sub":"L0REMIPSUM@techacct.adobe.com",
+  "sub":"L0REMIPSUM@/techacct.adobe.com",
 
   "secret":"-----BEGIN PRIVATE KEY----L0rem\Ipsum-----END PRIVATE KEY-----"
 
