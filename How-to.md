@@ -1,4 +1,4 @@
-Start by follow the instructions in Configuration to set up the project.
+Start by follow the instructions in **Configuration** to set up the project.
 
 Once all dependencies are loaded, create an API object with an argument of 'config.json':
 
