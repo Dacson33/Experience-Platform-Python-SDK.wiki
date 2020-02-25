@@ -8,7 +8,8 @@ Once the config file is created, put it into the project directory in the same f
 ### Config.Json
 For creating the config.json file, use the following format, with all blank strings replaced with correct values:
 
-```{
+```
+{
 
   "api_key":"",
 
@@ -20,7 +21,8 @@ For creating the config.json file, use the following format, with all blank stri
 
   "secret":""
 
-}```
+}
+```
 
 You can gather the necessary information for the config file by following the tutorial at: https://www.adobe.io/apis/experienceplatform/home/tutorials/alltutorials.html#!api-specification/markdown/narrative/tutorials/authenticate_to_acp_tutorial/authenticate_to_acp_tutorial.md
 
