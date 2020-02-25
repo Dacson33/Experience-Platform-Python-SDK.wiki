@@ -1,7 +1,9 @@
 ### Project Configuration
 Our project was built in Python 3.7, and may not work as anticipated on a lower version number.
 
-The file requirements.txt has all the dependency information inside it. For easy setup, you can call `pip install -r requirements.txt` while in the project directory to install all dependencies for you.
+The file requirements.txt has all the dependency information inside it. For easy setup, you can call 
+`pip install -r requirements.txt`
+while in the project directory to install all dependencies for you.
 
 Once the config file is created, put it into the project directory in the same folder as API.py.
 
