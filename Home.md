@@ -1,4 +1,4 @@
-Welcome to the Adobe Experience Platform Python SDK wiki. (Bit of a mouthful, isn't it)
+Welcome to the Adobe Experience Platform Python SDK wiki.
 
 **About** has general information about the SDK
 
