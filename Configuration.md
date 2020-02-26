@@ -44,6 +44,7 @@ secret = private.key
 
 ### Example
 
+```
 {
 
   "api_key":"L0remIpsum",
@@ -57,3 +58,4 @@ secret = private.key
   "secret":"-----BEGIN PRIVATE KEY----L0rem\Ipsum-----END PRIVATE KEY-----"
 
 }
+```
