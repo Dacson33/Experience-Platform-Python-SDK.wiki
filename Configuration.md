@@ -32,15 +32,13 @@ You can gather the necessary information for the config file by following the [t
 
 The tutorial uses a few different names for things, so here's what each value should hold:
 
+```
 api_key = API Key (Client ID)
-
 client_secret = Client secret
-
 ims_org = Organization ID
-
 sub = Technical account email
-
 secret = private.key
+```
 
 ### Example
 
