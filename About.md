@@ -1,4 +1,4 @@
-This is the Python SDK for accessing the Adobe Experience Platform. If Python does not suite your needs, there is a Java SDK you could try instead.
+This is the Python SDK for accessing the Adobe Experience Platform. If Python does not suite your needs, there is a Java SDK [here](https://github.com/adamqure/experience-cloud-etl-java-sdk).
 
 The purpose of this SDK is to enable users to easily create and upload batches to datasets in the Adobe Experience Platform, and receive useful and timely reporting on said batch uploads.
 
