@@ -4,10 +4,10 @@ Before you use any of these tutorials, follow the instructions in **Configuratio
 In each of the tutorials below, we will assume you have a config.json file, in addition to any other requirements. The values in parentheses after each listed requirement is the value for that requirement used in the code snippet attached. 
 
 ## Upload File to Adobe Experience Platform
-### Requirements:
+### Requirements
 * A json file name    (test.json)
 * A dataset ID     (1234)
-### Description:
+### Description
 1. Instantiate an API object
 2. Call upload on the API object, with the json file name as the first parameter, and the dataset ID as the second.
 ### Notes
@@ -16,6 +16,7 @@ In each of the tutorials below, we will assume you have a config.json file, in a
 ### Debugging
 * If you get an upload failed when you upload to a valid dataset, check to make sure you have proper authorization to access that dataset in your config.json file.
 * To get more information on a failed batch, check out the tutorial labelled Report Batch Status.
+### Example
 ```
 api = API('config.json')
 api.upload(['test.json'], '1234')
@@ -24,10 +25,20 @@ api.upload(['test.json'], '1234')
 ## Generate Access Token
 ### Requirements:
 None
+### Description
+1. Instantiate an API object
+2. Call access on the API object to create an AuthToken object.
+3. Call get_token on the AuthToken object to get the actual authorization string.
+### Notes
+* This is done automatically in the API initialization, so this use case only applies to generating a new access token.
+* The other members of AuthToken are expiration, a number of milliseconds before it expires from the time it was created, and expiration_date, a date-time of when the AuthToken will expire.
+### Debugging
+* If this method is failing, check your client_secret, client_id, and jwt token in config.json. They may be outdated or inaccurate.
+### Example
 ```
 api = API('config.json')
 authentication = api.access()
-token = authentication.getToken()
+token = authentication.get_token()
 ```
 
 ## Get Dataset List
