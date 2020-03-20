@@ -1,14 +1,19 @@
 ## First Steps
 Before you use any of these tutorials, follow the instructions in **Configuration** to set up the project.
 
+In each of the tutorials below, we will assume you have a config.json file, in addition to any other requirements. The values in parentheses after each listed requirement is the value for that requirement used in the code snippet attached. 
+
 ## Upload File to Adobe Experience Platform
-If you want to upload to the Adobe Experience Platform, you will need: a config.json file, the json file to upload, and the id for the dataset you would like to upload to.
+### Requirements:
+* The json file to upload (test.json)
+* The ID for the dataset you are uploading to (1234)
 ```
 api = API('config.json')
 api.upload(['test.json'], '1234')
 ```
 
 ## Generate Access Token
+
 ```
 api = API('config.json')
 authentication = api.access()
