@@ -6,14 +6,15 @@ In each of the tutorials below, we will assume you have a config.json file, in a
 ## Upload File to Adobe Experience Platform
 ### Requirements:
 * The json file to upload (test.json)
-* The ID for the dataset you are uploading to (1234)
+* A dataset ID (1234)
 ```
 api = API('config.json')
 api.upload(['test.json'], '1234')
 ```
 
 ## Generate Access Token
-
+### Requirements:
+None
 ```
 api = API('config.json')
 authentication = api.access()
@@ -21,24 +22,32 @@ token = authentication.getToken()
 ```
 
 ## Get Dataset List
+### Requirements:
+None
 ```
 api = API('config.json')
 datasets = api.dataId()
 ```
 
 ## Use a New Config File with an Old API Object
+### Requirements:
+* A new config.json file (new_config.json)
 ```
 api = API('config.json')
 api.initConfig('new_config.json')
 ```
 
 ## Report Batch Status
+### Requirements:
+* A batch id (5678)
 ```
 api = API('config.json')
-api.report('1234')
+api.report('5678')
 ```
 
 ## Validate that Dataset is in Account
+### Requirements:
+* A dataset id (1234)
 ```
 api = API('config.json')
 api.validate('1234')
