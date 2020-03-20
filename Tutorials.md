@@ -7,6 +7,15 @@ In each of the tutorials below, we will assume you have a config.json file, in a
 ### Requirements:
 * A json file name    (test.json)
 * A dataset ID     (1234)
+### Description:
+1. Instantiate an API object
+2. Call upload on the API object, with the json file name as the first parameter, and the dataset ID as the second.
+### Notes
+* You may send multiple files through in the files parameter. Just pass through a list with each file name.
+* There is a third parameter, which is Boolean representing whether or not the upload should block until the batch is finished loading. Use this if you wish to start many batches at once, or if you don't have time to wait for the reporting.
+### Debugging
+* If you get an upload failed when you upload to a valid dataset, check to make sure you have proper authorization to access that dataset in your config.json file.
+* To get more information on a failed batch, check out the tutorial labelled Report Batch Status.
 ```
 api = API('config.json')
 api.upload(['test.json'], '1234')
