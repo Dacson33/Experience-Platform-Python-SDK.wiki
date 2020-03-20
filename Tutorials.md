@@ -5,7 +5,7 @@ In each of the tutorials below, we will assume you have a config.json file, in a
 
 ## Upload File to Adobe Experience Platform
 ### Requirements:
-* The json file to upload     (test.json)
+* A json file name    (test.json)
 * A dataset ID     (1234)
 ```
 api = API('config.json')
@@ -31,7 +31,7 @@ datasets = api.dataId()
 
 ## Use a New Config File with an Old API Object
 ### Requirements:
-* A new config.json file     (new_config.json)
+* A config.json file name    (new_config.json)
 ```
 api = API('config.json')
 api.initConfig('new_config.json')
