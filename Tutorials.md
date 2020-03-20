@@ -43,15 +43,29 @@ token = authentication.get_token()
 
 ## Get Dataset List
 ### Requirements:
-None
+* A number of datasets to get (5)
+### Description
+1. Instantiate an API object
+2. Call get_datasets on the API object with the number of datasets to get as the first parameter.
+### Notes
+* The datasets gotten are the most recent datasets, and this function only returns the id, and does not give identifying information. If you wish to find a specific dataset, using the tools on the Adobe Experience Platform GUI will be more effective.
+### Debugging
+* The datasets returned by this function may have varying schemas, and will not allow arbitrary files to be uploaded to them. If you are getting errors with a dataset ID, check the schema before using it.
+### Example
 ```
 api = API('config.json')
-datasets = api.dataId()
+datasets = api.get_datasets(5)
 ```
 
 ## Use a New Config File with an Old API Object
 ### Requirements:
 * A config.json file name    (new_config.json)
+### Description
+1. Instantiate an API object
+2. 
+### Notes
+### Debugging
+### Example
 ```
 api = API('config.json')
 api.initConfig('new_config.json')
@@ -60,6 +74,12 @@ api.initConfig('new_config.json')
 ## Report Batch Status
 ### Requirements:
 * A batch ID     (5678)
+### Description
+1. Instantiate an API object
+2. 
+### Notes
+### Debugging
+### Example
 ```
 api = API('config.json')
 api.report('5678')
@@ -68,6 +88,12 @@ api.report('5678')
 ## Validate that Dataset is in Account
 ### Requirements:
 * A dataset ID     (1234)
+### Description
+1. Instantiate an API object
+2. 
+### Notes
+### Debugging
+### Example
 ```
 api = API('config.json')
 api.validate('1234')
