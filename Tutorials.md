@@ -97,9 +97,11 @@ api.report('5678')
 * A dataset ID     (1234)
 ### Description
 1. Instantiate an API object
-2. 
+2. Call validate on the API object with a first value of the dataset ID.
 ### Notes
+* This lets you know whether a dataset exists for the current account, but does not give any other identifying information about the Schema or the name. If you wish to learn more about a specific dataset, using the tools on the Adobe Experience Platform GUI will be more effective.
 ### Debugging
+* This function will check to make sure a dataset ID is tied to the account given by the config.json file. If you are sure you have a valid dataset ID, but this function isn't working, check the values in the config.json file and make sure they are accurate.
 ### Example
 ```
 api = API('config.json')
