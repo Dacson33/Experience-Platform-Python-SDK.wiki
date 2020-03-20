@@ -80,9 +80,12 @@ api.init_config('new_config.json')
 * A batch ID     (5678)
 ### Description
 1. Instantiate an API object
-2. 
+2. Call report on the API object with the batch ID as the first parameter.
 ### Notes
+* This function will block until the selected batch has finished loading, and is in a success or failed state.
+* There is a second parameter, which is a Boolean of whether to print out the full json response from the batch status.
 ### Debugging
+* Use a True value as the second parameter to help debug why a batch failed. The full json response is much more helpful than a value of "Failed".
 ### Example
 ```
 api = API('config.json')
