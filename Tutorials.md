@@ -62,13 +62,17 @@ datasets = api.get_datasets(5)
 * A config.json file name    (new_config.json)
 ### Description
 1. Instantiate an API object
-2. 
+2. Call init_config on the API object, with the new config.json file name as the first parameter.
 ### Notes
+* This will overwrite all the existing variables instantiated from config.json. It will not work if you only add changed fields to the new file. 
+* The function will return a Boolean on whether it was successful, for easier use inside if statements.
 ### Debugging
+* Even if the function succeeds, it does not guarantee that the values inside are valid values. 
+* However, if the function fails, it guarantees that at least one of the required fields is either non-existent or the empty string, and thus is invalid.
 ### Example
 ```
 api = API('config.json')
-api.initConfig('new_config.json')
+api.init_config('new_config.json')
 ```
 
 ## Report Batch Status
