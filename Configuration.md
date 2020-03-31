@@ -7,7 +7,7 @@ The file requirements.txt has all the dependency information inside it. For easy
 
 while in the project directory to install all dependencies for you.
 
-Once the config file is created, put it into the project directory in the same folder as API.py.
+Once the config file is created, put it inside whatever folder you plan to be running commands from, or the project directory on the same level as API.py if you plan on modifying the SDK directly.
 
 ### Config.Json
 For creating the config.json file, use the following format, with all blank strings replaced with correct values:
