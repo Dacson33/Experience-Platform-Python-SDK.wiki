@@ -37,6 +37,7 @@ None
 * If this method is failing, check your client_secret, client_id, and jwt token in config.json. They may be outdated or inaccurate.
 ### Example
 ```
+from aep_sdk.API import API
 api = API('config.json')
 authentication = api.access()
 token = authentication.get_token()
@@ -54,6 +55,7 @@ token = authentication.get_token()
 * The datasets returned by this function may have varying schemas, and will not allow arbitrary files to be uploaded to them. If you are getting errors with a dataset ID, check the schema before using it.
 ### Example
 ```
+from aep_sdk.API import API
 api = API('config.json')
 datasets = api.get_datasets(5)
 ```
@@ -72,6 +74,7 @@ datasets = api.get_datasets(5)
 * However, if the function fails, it guarantees that at least one of the required fields is either non-existent or the empty string, and thus is invalid.
 ### Example
 ```
+from aep_sdk.API import API
 api = API('config.json')
 api.init_config('new_config.json')
 ```
@@ -89,6 +92,7 @@ api.init_config('new_config.json')
 * Use a True value as the second parameter to help debug why a batch failed. The full json response is much more helpful than a value of "Failed".
 ### Example
 ```
+from aep_sdk.API import API
 api = API('config.json')
 api.report('5678')
 ```
@@ -105,6 +109,7 @@ api.report('5678')
 * This function will check to make sure a dataset ID is tied to the account given by the config.json file. If you are sure you have a valid dataset ID, but this function isn't working, check the values in the config.json file and make sure they are accurate.
 ### Example
 ```
+from aep_sdk.API import API
 api = API('config.json')
 api.validate('1234')
 ```
