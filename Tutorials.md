@@ -18,6 +18,7 @@ In each of the tutorials below, we will assume you have a config.json file, in a
 * To get more information on a failed batch, check out the tutorial labelled Report Batch Status.
 ### Example
 ```
+from aep_sdk.API import API
 api = API('config.json')
 api.upload(['test.json'], '1234')
 ```
