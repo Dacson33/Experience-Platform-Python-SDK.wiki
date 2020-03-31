@@ -6,9 +6,12 @@ If you would like to install this SDK, use the following command: `pip install a
 
 **About** has general information about the SDK
 
-**How-to** has information about setting up and using the SDK in your projects.
+
 
 **Configuration** has information for what a config.json file should look like, and what dependencies you will need for the SDK to run.
+
+**How-to** has information about setting up and using the SDK in your projects.
+
 
 
 ### Disclaimer:
