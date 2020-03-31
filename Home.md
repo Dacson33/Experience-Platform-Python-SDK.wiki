@@ -1,5 +1,9 @@
 Welcome to the Adobe Experience Platform Python SDK wiki.
 
+If you would like to install this SDK, use the following command:
+
+`pip install aep_sdk`
+
 **About** has general information about the SDK
 
 **How-to** has information about setting up and using the SDK in your projects.
