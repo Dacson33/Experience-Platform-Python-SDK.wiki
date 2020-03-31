@@ -4,6 +4,8 @@ If you would like to install this SDK, use the following command:
 
 `pip install aep_sdk`
 
+The other pages in the wiki are as follows:
+
 **About** has general information about the SDK
 
 **How-to** has information about setting up and using the SDK in your projects.
