@@ -23,6 +23,41 @@ api = API('config.json')
 api.upload(['test.json'], '1234')
 ```
 
+## Report Batch Status
+### Requirements:
+* A batch ID     (5678)
+### Description
+1. Instantiate an API object
+2. Call report on the API object with the batch ID as the first parameter.
+### Notes
+* This function will block until the selected batch has finished loading, and is in a success or failed state.
+* There is a second parameter, which is a Boolean of whether to print out the full json response from the batch status.
+### Debugging
+* Use a True value as the second parameter to help debug why a batch failed. The full json response is much more helpful than a value of "Failed".
+### Example
+```
+from aep_sdk.API import API
+api = API('config.json')
+api.report('5678')
+```
+
+## Validate that Dataset is in Account
+### Requirements:
+* A dataset ID     (1234)
+### Description
+1. Instantiate an API object
+2. Call validate on the API object with a first value of the dataset ID.
+### Notes
+* This lets you know whether a dataset exists for the current account, but does not give any other identifying information about the Schema or the name. If you wish to learn more about a specific dataset, using the tools on the Adobe Experience Platform GUI will be more effective.
+### Debugging
+* This function will check to make sure a dataset ID is tied to the account given by the config.json file. If you are sure you have a valid dataset ID, but this function isn't working, check the values in the config.json file and make sure they are accurate.
+### Example
+```
+from aep_sdk.API import API
+api = API('config.json')
+api.validate('1234')
+```
+
 ## Generate Access Token
 ### Requirements:
 None
@@ -77,39 +112,4 @@ datasets = api.get_datasets(5)
 from aep_sdk.API import API
 api = API('config.json')
 api.init_config('new_config.json')
-```
-
-## Report Batch Status
-### Requirements:
-* A batch ID     (5678)
-### Description
-1. Instantiate an API object
-2. Call report on the API object with the batch ID as the first parameter.
-### Notes
-* This function will block until the selected batch has finished loading, and is in a success or failed state.
-* There is a second parameter, which is a Boolean of whether to print out the full json response from the batch status.
-### Debugging
-* Use a True value as the second parameter to help debug why a batch failed. The full json response is much more helpful than a value of "Failed".
-### Example
-```
-from aep_sdk.API import API
-api = API('config.json')
-api.report('5678')
-```
-
-## Validate that Dataset is in Account
-### Requirements:
-* A dataset ID     (1234)
-### Description
-1. Instantiate an API object
-2. Call validate on the API object with a first value of the dataset ID.
-### Notes
-* This lets you know whether a dataset exists for the current account, but does not give any other identifying information about the Schema or the name. If you wish to learn more about a specific dataset, using the tools on the Adobe Experience Platform GUI will be more effective.
-### Debugging
-* This function will check to make sure a dataset ID is tied to the account given by the config.json file. If you are sure you have a valid dataset ID, but this function isn't working, check the values in the config.json file and make sure they are accurate.
-### Example
-```
-from aep_sdk.API import API
-api = API('config.json')
-api.validate('1234')
 ```
